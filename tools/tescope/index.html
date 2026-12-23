@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEscope 0.2.2: TE consensus profiling, documentation and download | OmicsBase</title>
+<meta name="description" content="TEscope projects genomic signals onto transposable-element consensus coordinates. Desktop app and CLI, MIT licence. Download version 0.2.2 for Windows, macOS and Linux.">
+<link rel="canonical" href="https://omicsbase.org/tools/tescope/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OmicsBase">
+<meta property="og:title" content="TEscope: signals on transposable-element consensus coordinates">
+<meta property="og:description" content="TEscope projects genomic signals onto transposable-element consensus coordinates. Desktop app and CLI, MIT licence. Download version 0.2.2 for Windows, macOS and Linux.">
+<meta property="og:url" content="https://omicsbase.org/tools/tescope/">
+<meta property="og:image" content="https://omicsbase.org/assets/img/og-tescope.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TEscope logo with the text: signals on transposable-element consensus coordinates">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TEscope: signals on transposable-element consensus coordinates">
+<meta name="twitter:description" content="TEscope projects genomic signals onto transposable-element consensus coordinates. Desktop app and CLI, MIT licence. Download version 0.2.2 for Windows, macOS and Linux.">
+<meta name="twitter:image" content="https://omicsbase.org/assets/img/og-tescope.png">
+<meta name="twitter:image:alt" content="TEscope logo with the text: signals on transposable-element consensus coordinates">
+<meta name="theme-color" content="#12294A">
+<link rel="icon" href="../../assets/img/favicon.png" type="image/png">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/img/omicsbase-mark.svg" alt="" width="30" height="30">OmicsBase</a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="../../#resources">Resources</a></li>
+        <li><a href="../../tools/tescope/" aria-current="page">TEscope</a></li>
+        <li><a href="../../tools/tescope/#download">Download</a></li>
+        <li><a href="../../tools/tescope/#docs">Documentation</a></li>
+        <li><a href="../../#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="product-head">
+      <img class="product-symbol" src="../../assets/img/tescope_symbol.svg" alt="" width="72" height="72">
+      <div>
+        <p class="eyebrow">TE consensus profiling · desktop app and CLI</p>
+        <h1 id="hero-title">TEscope</h1>
+        <p class="lede">Load your own coverage, peak and site files and see
+        them on transposable-element consensus coordinates: every annotation record, full
+        length or fragment, is projected onto the consensus coordinates of the element
+        model, and every aggregate shows how many records support it.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#download">Download 0.2.2</a>
+          <a class="btn btn-ghost" href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/index.md">Documentation</a>
+          <a class="btn btn-ghost" href="https://github.com/rna-current/tescope-public">Source code</a>
+        </div>
+        <p class="small muted" style="margin-top:1.2rem">Current release 0.2.2 (23 December 2026) · MIT licence ·
+        <a href="https://doi.org/10.5281/zenodo.25550699">doi:10.5281/zenodo.25550699</a></p>
+      </div>
+    </div>
+    <figure class="schematic" aria-labelledby="schem-cap">
+      <svg viewBox="0 0 420 190" role="img" aria-labelledby="schem-title schem-desc">
+        <title id="schem-title">Consensus coordinates versus per-copy rescaling</title>
+        <desc id="schem-desc">A consensus bar from 5 prime to 3 prime with three copies drawn beneath it at
+        the positions they align to: a near full-length copy, a 3 prime fragment and a short 5 prime fragment.</desc>
+        <text x="10" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#4A5468">consensus</text>
+        <rect x="90" y="12" width="310" height="12" rx="6" fill="#12294A"/>
+        <text x="90" y="44" font-family="system-ui, sans-serif" font-size="11" fill="#4A5468">5′</text>
+        <text x="392" y="44" font-family="system-ui, sans-serif" font-size="11" fill="#4A5468">3′</text>
+        <g font-family="system-ui, sans-serif" font-size="12" fill="#4A5468">
+          <text x="10" y="80">copy A</text><text x="10" y="114">copy B</text><text x="10" y="148">copy C</text>
+        </g>
+        <rect x="112" y="70" width="276" height="10" rx="5" fill="#0B5E92"/>
+        <rect x="262" y="104" width="138" height="10" rx="5" fill="#0B5E92"/>
+        <rect x="112" y="138" width="64" height="10" rx="5" fill="#A8470F"/>
+        <g stroke="#B9C2D0" stroke-dasharray="3 4">
+          <line x1="112" y1="26" x2="112" y2="168"/><line x1="262" y1="26" x2="262" y2="168"/>
+        </g>
+        <text x="90" y="184" font-family="system-ui, sans-serif" font-size="11" fill="#4A5468">schematic, not data</text>
+      </svg>
+      <figcaption id="schem-cap">Fragments keep the position RepeatMasker aligned
+      them to, instead of being stretched to 0–100&nbsp;% of their own length.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section-tint" aria-labelledby="shot-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">In the application</p>
+      <h2 id="shot-title">The running application</h2>
+    </div>
+    <figure class="figure" data-reveal>
+      <a href="../../assets/img/tescope-0.2.2dev-loci-feature-strip-1610.png">
+        <img src="../../assets/img/tescope-0.2.2dev-loci-feature-strip-800.png"
+             srcset="../../assets/img/tescope-0.2.2dev-loci-feature-strip-800.png 800w, ../../assets/img/tescope-0.2.2dev-loci-feature-strip-1610.png 1610w"
+             sizes="(max-width: 1200px) 100vw, 1180px" width="1610" height="1014" loading="lazy"
+             alt="TEscope main window with the Loci tab open: a sidebar with reference genome hg38, the repeat tree with L1HS selected, copy filters and the consensus-features box; a table of L1HS loci; and a plot of H3K9me3 fold change along the L1HS consensus comparing a 20-record subset with all 1,661 eligible records, with a hatched strip of user-defined segments labelled 5′UTR, ORF1, ORF2 and 3′UTR above it and a copies-per-bin panel below.">
+      </a>
+      <figcaption><strong>TEscope 0.2.2 development-build capture (recorded before release).</strong>
+      ENCODE K562 H3K9me3 fold-change signal and replicated peaks on human L1HS
+      copies (hg38 RepeatMasker annotation): an explicit 20-record subset compared
+      with all 1,661 eligible records in the Loci tab. The hatched strip shows
+      user-defined, sequence-derived L1HS segment boundaries on the 6,155-bp
+      consensus (inferred from an ORF scan of model-spanning hg38 annotation records), not
+      Dfam-verified domains: the application's Dfam check withheld its features
+      as an incompatible consensus. The subset is the 20 full-length records with
+      the highest mean signal, chosen to demonstrate the subset workflow, and is
+      enriched by construction. Software demonstration only; no biological
+      claim. Unaltered capture of the running application, cropped to the window
+      frame and shown down-scaled (select the image for full resolution).
+      <strong>The consensus-feature strip is included in release 0.2.2.</strong></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="what-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Capabilities</p>
+      <h2 id="what-title">What TEscope does</h2>
+      <p class="muted">A visualisation and aggregation tool for signals you
+      have already produced. It does not quantify TE expression or rescue
+      multi-mapping reads.</p>
+    </div>
+    <div class="grid-3">
+      <div class="feature" data-reveal><h3>Consensus coordinates</h3>
+        <p>Uses the consensus positions RepeatMasker already reports
+        (<code>.out</code> files or UCSC <code>rmsk</code> tables); annotations
+        for hg38, hg19, mm39 and mm10 download once, any other assembly imports
+        from its own RepeatMasker output.</p></div>
+      <div class="feature" data-reveal><h3>Fragment- and strand-aware</h3>
+        <p>Filter copies by genomic length, consensus coverage and completeness
+        class (full-length, 5′- or 3′-truncated, internal); every copy is
+        oriented 5′→3′ along the consensus.</p></div>
+      <div class="feature" data-reveal><h3>Explicit denominators</h3>
+        <p>Aggregates report per-bin copy support (<code>n_elements</code>)
+        under every profile. Missing data are labelled unavailable, never
+        averaged in as zero.</p></div>
+      <div class="feature" data-reveal><h3>Your formats</h3>
+        <p>bigWig and bedGraph coverage, BED, narrowPeak and broadPeak
+        intervals, site lists; BAM/CRAM coverage on Linux and macOS.
+        Replicates combine by group.</p></div>
+      <div class="feature" data-reveal><h3>Per-copy views</h3>
+        <p>Profile, per-copy heatmap, a Loci table with a Locus Inspector, and
+        explicit subset-versus-eligible comparison that re-aggregates the
+        original per-copy values.</p></div>
+      <div class="feature" data-reveal><h3>Local-first</h3>
+        <p>Signal analysis runs locally. Public RepeatMasker annotations can be
+        downloaded and cached. Version 0.2.2 also offers
+        optional Dfam metadata requests and a network diagnostic.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" aria-labelledby="use-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Workflows</p>
+      <h2 id="use-title">Desktop or command line, same analysis core</h2>
+      <p class="muted">The GUI and the CLI call one shared implementation, so a
+      project saved in the application reruns headless with the same
+      result tables.</p>
+    </div>
+    <div class="grid-2">
+      <div data-reveal>
+        <h3>In the desktop application</h3>
+        <ol class="steps">
+          <li>Choose the reference genome (for example <code>hg38</code>) and
+          press <em>Download annotation</em> once, or <em>Import custom…</em>
+          with a RepeatMasker <code>.out</code> file.</li>
+          <li>Search for a TE subfamily such as <code>L1HS</code>; the copy count
+          is shown in the tree.</li>
+          <li>Add or drag in signal files and assign group and replicate.</li>
+          <li>Set copy filters; a live counter shows how many copies the run will use.</li>
+          <li>Run, then inspect the Profile, Heatmap, Loci and QC tabs.</li>
+          <li>Export figures (PNG, SVG, PDF), all tables (TSV) and the project
+          file (<em>File ▸ Save project…</em>).</li>
+        </ol>
+      </div>
+      <div data-reveal>
+        <h3>On the command line</h3>
+<pre><code><span class="cmt"># one-time: fetch the hg38 RepeatMasker annotation from UCSC</span>
+tescope reference fetch hg38
+<span class="cmt"># or import a file you downloaded yourself (offline machines)</span>
+tescope reference add --assembly hg38 \
+    --repeatmasker hg38.fa.out.gz
+
+<span class="cmt"># profile a signal over L1HS and save the project file</span>
+tescope profile --genome hg38 --te L1HS \
+    --signal sample.bw --peaks peaks.narrowPeak \
+    --min-consensus-coverage 0.5 \
+    --out results/ --save-config l1hs.yaml
+
+<span class="cmt"># rerun any saved project headless (GUI-saved files too)</span>
+tescope run l1hs.yaml
+
+<span class="cmt"># start the desktop application from a wheel install</span>
+tescope gui</code></pre>
+        <p class="small muted">File names such as <code>sample.bw</code> and
+        <code>l1hs.yaml</code> stand for your own files; no project file ships
+        with TEscope. A built-in check, <code>tescope self-test &lt;out_dir&gt;</code>,
+        is included in 0.2.2. The acceptance pack below provides
+        an additional offline installation check.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="example-title">
+  <div class="wrap grid-2">
+    <div class="prose" data-reveal>
+      <p class="eyebrow">Real-data example</p>
+      <h2 id="example-title">H3K9me3 over L1HS in K562</h2>
+      <p>The repository includes a complete example built on public ENCODE
+      data: experiment ENCSR000APE (K562), H3K9me3 fold change over control
+      and replicated peaks, profiled across the 1,661 hg38 RepeatMasker L1HS
+      records. A script downloads the two ENCODE files and checks their MD5
+      sums; the data are not redistributed. Canonical output tables are kept
+      in the repository so a rerun can be compared byte for byte.</p>
+      <p><a href="https://github.com/rna-current/tescope-public/tree/v0.2.2/examples/h3k9me3_l1hs">Open the example (version 0.2.2)</a></p>
+    </div>
+    <div data-reveal>
+<pre><code><span class="cmt"># inside examples/h3k9me3_l1hs/</span>
+./fetch_data.sh
+tescope run h3k9me3_l1hs_all.yaml      <span class="cmt"># results/all/</span>
+python select_demo_loci.py results/all \
+    demo_selection.regenerated.yaml
+tescope run h3k9me3_l1hs_subset.yaml   <span class="cmt"># results/subset/</span></code></pre>
+      <p class="small muted">The 20-locus subset is exploratory: it selects
+      the full-length copies with the highest mean fold change to show the
+      subset workflow, so it is enriched by construction and is not a
+      biological finding.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="download" aria-labelledby="dl-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Download</p>
+      <h2 id="dl-title">Download TEscope 0.2.2</h2>
+    </div>
+    <div class="release-bar">
+      <strong>Version 0.2.2</strong>
+      <span>Released 23 December 2026</span>
+      <span><a href="https://github.com/rna-current/tescope-public/releases/tag/v0.2.2">GitHub release page</a></span>
+      <span>Archived: <a href="https://doi.org/10.5281/zenodo.25550699">doi:10.5281/zenodo.25550699</a></span>
+      <span>Each file also has a <code>.sha256</code> companion on the release page.</span>
+    </div>
+    <div class="notice">
+      <p><strong>Before you download.</strong> Windows builds are unsigned;
+      the macOS app is ad-hoc signed and not notarized. Security prompts may appear;
+      check the SHA-256 first. Linux packaged GUI checks and macOS launch/About/quit
+      checks were observed; final Windows package checks were automated. These checks
+      are not a usability study or a guarantee for every machine.</p>
+    </div>
+    <div class="os-grid">
+      <article class="os-card" aria-labelledby="os-windows" data-reveal>
+        <header><span class="os-icon" aria-hidden="true"><svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M0 93.7l183.6-25.3 0 177.4-183.6 0 0-152.1zM0 418.3l183.6 25.3 0-175.2-183.6 0 0 149.9zm203.8 28l244.2 33.7 0-211.6-244.2 0 0 177.9zm0-380.6l0 180.1 244.2 0 0-213.8-244.2 33.7z"/></svg></span>
+          <div><h3 id="os-windows">Windows</h3><p class="req">Windows 10/11 · x86_64</p></div></header>
+        <ul class="limits" aria-label="Limits of the Windows build"><li>x86_64 only (Windows 10/11).</li><li>Unsigned: expect a SmartScreen warning.</li><li>BAM/CRAM input is not available on Windows.</li></ul>
+        <div class="asset">
+          <p class="asset-name">TEscope-0.2.2-setup.exe</p>
+          <dl>
+            <dt>Version</dt><dd>0.2.2</dd>
+            <dt>Architecture</dt><dd>x86_64</dd>
+            <dt>Package</dt><dd>installer (Inno Setup, per-user, unsigned)</dd>
+            <dt>Size</dt><dd data-size-bytes="68047826">68.0 MB (68,047,826 bytes)</dd>
+          </dl>
+          <div class="sha"><code id="sha-0" data-sha256-for="TEscope-0.2.2-setup.exe">ed0511355e3f97a3b34e101bbf391c6fbaeeffdb4b2b43e6092d8005f9ebc47a</code><button type="button" class="copy" data-copy="sha-0" data-label="TEscope-0.2.2-setup.exe" hidden>Copy</button></div>
+          <a class="btn btn-primary" href="https://github.com/rna-current/tescope-public/releases/download/v0.2.2/TEscope-0.2.2-setup.exe" data-asset="TEscope-0.2.2-setup.exe">Download <span class="visually-hidden">TEscope-0.2.2-setup.exe</span>(68.0 MB)</a>
+          <details class="install"><summary>Install steps</summary><ol><li>Check the file: <code>Get-FileHash .\TEscope-0.2.2-setup.exe -Algorithm SHA256</code> (PowerShell) must print the SHA-256 above.</li><li>Run the installer. It installs for the current user only and needs no administrator rights.</li><li>SmartScreen shows “Windows protected your PC” because the build is unsigned: after checking the hash, choose <em>More info ▸ Run anyway</em>.</li></ol></details>
+        </div>
+        <div class="asset">
+          <p class="asset-name">TEscope-0.2.2-windows-x86_64-portable.zip</p>
+          <dl>
+            <dt>Version</dt><dd>0.2.2</dd>
+            <dt>Architecture</dt><dd>x86_64</dd>
+            <dt>Package</dt><dd>portable zip (unsigned)</dd>
+            <dt>Size</dt><dd data-size-bytes="93983727">94.0 MB (93,983,727 bytes)</dd>
+          </dl>
+          <div class="sha"><code id="sha-1" data-sha256-for="TEscope-0.2.2-windows-x86_64-portable.zip">751d9f8b77c44deded85c2a736dd167377b91b886ca79ffb9cc56aa5399ea6e7</code><button type="button" class="copy" data-copy="sha-1" data-label="TEscope-0.2.2-windows-x86_64-portable.zip" hidden>Copy</button></div>
+          <a class="btn btn-primary" href="https://github.com/rna-current/tescope-public/releases/download/v0.2.2/TEscope-0.2.2-windows-x86_64-portable.zip" data-asset="TEscope-0.2.2-windows-x86_64-portable.zip">Download <span class="visually-hidden">TEscope-0.2.2-windows-x86_64-portable.zip</span>(94.0 MB)</a>
+          <details class="install"><summary>Install steps</summary><ol><li>Check the file with <code>Get-FileHash</code> as above.</li><li>Right-click ▸ <em>Extract All…</em>, then start <code>TEscope\TEscope.exe</code>.</li><li>Keep the extracted folder together; the program needs the files next to it.</li></ol></details>
+        </div>
+      </article>
+      <article class="os-card" aria-labelledby="os-macos" data-reveal>
+        <header><span class="os-icon" aria-hidden="true"><svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M319.1 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7-55.8 .9-115.1 44.5-115.1 133.2 0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM262.5 104.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg></span>
+          <div><h3 id="os-macos">macOS</h3><p class="req">macOS · Apple silicon (arm64)</p></div></header>
+        <ul class="limits" aria-label="Limits of the macOS build"><li>Apple silicon (arm64) only; Intel Macs are not supported by this build.</li><li>Ad-hoc signed, not notarized: Gatekeeper approval may be required.</li></ul>
+        <div class="asset">
+          <p class="asset-name">TEscope-0.2.2-macos-arm64.zip</p>
+          <dl>
+            <dt>Version</dt><dd>0.2.2</dd>
+            <dt>Architecture</dt><dd>arm64 (Apple silicon)</dd>
+            <dt>Package</dt><dd>app bundle zip (ad-hoc signed, not notarized)</dd>
+            <dt>Size</dt><dd data-size-bytes="77046913">77.0 MB (77,046,913 bytes)</dd>
+          </dl>
+          <div class="sha"><code id="sha-2" data-sha256-for="TEscope-0.2.2-macos-arm64.zip">437753f3b2384c9d0a441e3ce176f7cb9a3fdc2c4c55eeacad030500ea3dca50</code><button type="button" class="copy" data-copy="sha-2" data-label="TEscope-0.2.2-macos-arm64.zip" hidden>Copy</button></div>
+          <a class="btn btn-primary" href="https://github.com/rna-current/tescope-public/releases/download/v0.2.2/TEscope-0.2.2-macos-arm64.zip" data-asset="TEscope-0.2.2-macos-arm64.zip">Download <span class="visually-hidden">TEscope-0.2.2-macos-arm64.zip</span>(77.0 MB)</a>
+          <details class="install"><summary>Install steps</summary><ol><li>Check the file: <code>shasum -a 256 TEscope-0.2.2-macos-arm64.zip</code></li><li>Unzip and move <code>TEscope.app</code> to Applications.</li><li>First start: Control-click the app ▸ <em>Open</em> ▸ <em>Open</em> (not notarized).</li></ol></details>
+        </div>
+      </article>
+      <article class="os-card" aria-labelledby="os-linux" data-reveal>
+        <header><span class="os-icon" aria-hidden="true"><svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M220.9 123.3c1 .5 1.8 1.7 3 1.7 1.1 0 2.8-.4 2.9-1.5 .2-1.4-1.9-2.3-3.2-2.9-1.7-.7-3.9-1-5.5-.1-.4 .2-.8 .7-.6 1.1 .3 1.3 2.3 1.1 3.4 1.7zM199 125c1.2 0 2-1.2 3-1.7 1.1-.6 3.1-.4 3.5-1.6 .2-.4-.2-.9-.6-1.1-1.6-.9-3.8-.6-5.5 .1-1.3 .6-3.4 1.5-3.2 2.9 .1 1 1.8 1.5 2.8 1.4zM420 403.8c-3.6-4-5.3-11.6-7.2-19.7-1.8-8.1-3.9-16.8-10.5-22.4-1.3-1.1-2.6-2.1-4-2.9-1.3-.8-2.7-1.5-4.1-2 9.2-27.3 5.6-54.5-3.7-79.1-11.4-30.1-31.3-56.4-46.5-74.4-17.1-21.5-33.7-41.9-33.4-72 .5-45.9 5.1-131.2-75.8-131.3-102.4-.2-76.8 103.4-77.9 135.2-1.7 23.4-6.4 41.8-22.5 64.7-18.9 22.5-45.5 58.8-58.1 96.7-6 17.9-8.8 36.1-6.2 53.3-6.5 5.8-11.4 14.7-16.6 20.2-4.2 4.3-10.3 5.9-17 8.3s-14 6-18.5 14.5c-2.1 3.9-2.8 8.1-2.8 12.4 0 3.9 .6 7.9 1.2 11.8 1.2 8.1 2.5 15.7 .8 20.8-5.2 14.4-5.9 24.4-2.2 31.7 3.8 7.3 11.4 10.5 20.1 12.3 17.3 3.6 40.8 2.7 59.3 12.5 19.8 10.4 39.9 14.1 55.9 10.4 11.6-2.6 21.1-9.6 25.9-20.2 12.5-.1 26.3-5.4 48.3-6.6 14.9-1.2 33.6 5.3 55.1 4.1 .6 2.3 1.4 4.6 2.5 6.7l0 .1c8.3 16.7 23.8 24.3 40.3 23 16.6-1.3 34.1-11 48.3-27.9 13.6-16.4 36-23.2 50.9-32.2 7.4-4.5 13.4-10.1 13.9-18.3 .4-8.2-4.4-17.3-15.5-29.7zM223.8 87.3c9.8-22.2 34.2-21.8 44-.4 6.5 14.2 3.6 30.9-4.3 40.4-1.6-.8-5.9-2.6-12.6-4.9 1.1-1.2 3.1-2.7 3.9-4.6 4.8-11.8-.2-27-9.1-27.3-7.3-.5-13.9 10.8-11.8 23-4.1-2-9.4-3.5-13-4.4-1-6.9-.3-14.6 2.9-21.8zM183.1 75.8c10.1 0 20.8 14.2 19.1 33.5-3.5 1-7.1 2.5-10.2 4.6 1.2-8.9-3.3-20.1-9.6-19.6-8.4 .7-9.8 21.2-1.8 28.1 1 .8 1.9-.2-5.9 5.5-15.6-14.6-10.5-52.1 8.4-52.1zm-13.6 60.7c6.2-4.6 13.6-10 14.1-10.5 4.7-4.4 13.5-14.2 27.9-14.2 7.1 0 15.6 2.3 25.9 8.9 6.3 4.1 11.3 4.4 22.6 9.3 8.4 3.5 13.7 9.7 10.5 18.2-2.6 7.1-11 14.4-22.7 18.1-11.1 3.6-19.8 16-38.2 14.9-3.9-.2-7-1-9.6-2.1-8-3.5-12.2-10.4-20-15-8.6-4.8-13.2-10.4-14.7-15.3-1.4-4.9 0-9 4.2-12.3zm3.3 334c-2.7 35.1-43.9 34.4-75.3 18-29.9-15.8-68.6-6.5-76.5-21.9-2.4-4.7-2.4-12.7 2.6-26.4l0-.2c2.4-7.6 .6-16-.6-23.9-1.2-7.8-1.8-15 .9-20 3.5-6.7 8.5-9.1 14.8-11.3 10.3-3.7 11.8-3.4 19.6-9.9 5.5-5.7 9.5-12.9 14.3-18 5.1-5.5 10-8.1 17.7-6.9 8.1 1.2 15.1 6.8 21.9 16l19.6 35.6c9.5 19.9 43.1 48.4 41 68.9zm-1.4-25.9c-4.1-6.6-9.6-13.6-14.4-19.6 7.1 0 14.2-2.2 16.7-8.9 2.3-6.2 0-14.9-7.4-24.9-13.5-18.2-38.3-32.5-38.3-32.5-13.5-8.4-21.1-18.7-24.6-29.9s-3-23.3-.3-35.2c5.2-22.9 18.6-45.2 27.2-59.2 2.3-1.7 .8 3.2-8.7 20.8-8.5 16.1-24.4 53.3-2.6 82.4 .6-20.7 5.5-41.8 13.8-61.5 12-27.4 37.3-74.9 39.3-112.7 1.1 .8 4.6 3.2 6.2 4.1 4.6 2.7 8.1 6.7 12.6 10.3 12.4 10 28.5 9.2 42.4 1.2 6.2-3.5 11.2-7.5 15.9-9 9.9-3.1 17.8-8.6 22.3-15 7.7 30.4 25.7 74.3 37.2 95.7 6.1 11.4 18.3 35.5 23.6 64.6 3.3-.1 7 .4 10.9 1.4 13.8-35.7-11.7-74.2-23.3-84.9-4.7-4.6-4.9-6.6-2.6-6.5 12.6 11.2 29.2 33.7 35.2 59 2.8 11.6 3.3 23.7 .4 35.7 16.4 6.8 35.9 17.9 30.7 34.8-2.2-.1-3.2 0-4.2 0 3.2-10.1-3.9-17.6-22.8-26.1-19.6-8.6-36-8.6-38.3 12.5-12.1 4.2-18.3 14.7-21.4 27.3-2.8 11.2-3.6 24.7-4.4 39.9-.5 7.7-3.6 18-6.8 29-32.1 22.9-76.7 32.9-114.3 7.2zm257.4-11.5c-.9 16.8-41.2 19.9-63.2 46.5-13.2 15.7-29.4 24.4-43.6 25.5s-26.5-4.8-33.7-19.3c-4.7-11.1-2.4-23.1 1.1-36.3 3.7-14.2 9.2-28.8 9.9-40.6 .8-15.2 1.7-28.5 4.2-38.7 2.6-10.3 6.6-17.2 13.7-21.1 .3-.2 .7-.3 1-.5 .8 13.2 7.3 26.6 18.8 29.5 12.6 3.3 30.7-7.5 38.4-16.3 9-.3 15.7-.9 22.6 5.1 9.9 8.5 7.1 30.3 17.1 41.6 10.6 11.6 14 19.5 13.7 24.6zM173.4 148.7c2 1.9 4.7 4.5 8 7.1 6.6 5.2 15.8 10.6 27.3 10.6 11.6 0 22.5-5.9 31.8-10.8 4.9-2.6 10.9-7 14.8-10.4s5.9-6.3 3.1-6.6-2.6 2.6-6 5.1c-4.4 3.2-9.7 7.4-13.9 9.8-7.4 4.2-19.5 10.2-29.9 10.2s-18.7-4.8-24.9-9.7c-3.1-2.5-5.7-5-7.7-6.9-1.5-1.4-1.9-4.6-4.3-4.9-1.4-.1-1.8 3.7 1.7 6.5z"/></svg></span>
+          <div><h3 id="os-linux">Linux</h3><p class="req">Linux · x86_64 · glibc ≥ 2.39</p></div></header>
+        <ul class="limits" aria-label="Limits of the Linux build"><li>x86_64 only; glibc-based distributions with glibc ≥ 2.39 (started on Rocky Linux 10.1; other distributions untested).</li></ul>
+        <div class="asset">
+          <p class="asset-name">TEscope-0.2.2-linux-x86_64.tar.gz</p>
+          <dl>
+            <dt>Version</dt><dd>0.2.2</dd>
+            <dt>Architecture</dt><dd>x86_64</dd>
+            <dt>Package</dt><dd>self-contained bundle tar.gz</dd>
+            <dt>Size</dt><dd data-size-bytes="152792512">152.8 MB (152,792,512 bytes)</dd>
+          </dl>
+          <div class="sha"><code id="sha-3" data-sha256-for="TEscope-0.2.2-linux-x86_64.tar.gz">ce02b281242f7340428fd1a0e63031c121d52a0599f03b2d1b8314e50285f20e</code><button type="button" class="copy" data-copy="sha-3" data-label="TEscope-0.2.2-linux-x86_64.tar.gz" hidden>Copy</button></div>
+          <a class="btn btn-primary" href="https://github.com/rna-current/tescope-public/releases/download/v0.2.2/TEscope-0.2.2-linux-x86_64.tar.gz" data-asset="TEscope-0.2.2-linux-x86_64.tar.gz">Download <span class="visually-hidden">TEscope-0.2.2-linux-x86_64.tar.gz</span>(152.8 MB)</a>
+          <details class="install"><summary>Install steps</summary><ol><li>Check the file: <code>sha256sum TEscope-0.2.2-linux-x86_64.tar.gz</code></li><li><code>tar xzf TEscope-0.2.2-linux-x86_64.tar.gz</code>, then run <code>./TEscope/TEscope</code></li><li>Needs glibc ≥ 2.39 (<code>ldd --version</code>); on older systems use the wheel.</li></ol></details>
+        </div>
+      </article>
+    </div>
+    <div class="allplat">
+      <h3>Any operating system: Python packages and test pack</h3>
+      <p><a href="https://doi.org/10.5281/zenodo.25550699">Archived software and reproduction bundle</a>
+      include figure source data and instructions for the real-data example.</p>
+      <p class="small muted">The wheel is needed for the command line,
+      scripting and HPC, and for BAM/CRAM input on Linux and macOS. TEscope is
+      not on PyPI; install the wheel file from the release.</p>
+      <div class="os-grid">
+      <article class="os-card" aria-labelledby="any-4" data-reveal>
+        <header><div><h4 id="any-4" class="h3like">Python wheel</h4><p class="req">Any OS · CPython 3.10–3.13 · CLI and GUI</p></div></header>
+        <div class="asset">
+          <p class="asset-name">tescope-0.2.2-py3-none-any.whl</p>
+          <dl>
+            <dt>Version</dt><dd>0.2.2</dd>
+            <dt>Architecture</dt><dd>any (pure Python, CPython 3.10-3.13)</dd>
+            <dt>Package</dt><dd>Python wheel</dd>
+            <dt>Size</dt><dd data-size-bytes="303626">303.6 kB (303,626 bytes)</dd>
+          </dl>
+          <div class="sha"><code id="sha-4" data-sha256-for="tescope-0.2.2-py3-none-any.whl">61a8802f4cff8e413622d65c344196c5c506161f58fe8be3e48d39e134e0da9c</code><button type="button" class="copy" data-copy="sha-4" data-label="tescope-0.2.2-py3-none-any.whl" hidden>Copy</button></div>
+          <a class="btn btn-primary" href="https://github.com/rna-current/tescope-public/releases/download/v0.2.2/tescope-0.2.2-py3-none-any.whl" data-asset="tescope-0.2.2-py3-none-any.whl">Download <span class="visually-hidden">tescope-0.2.2-py3-none-any.whl</span>(303.6 kB)</a>
+          <details class="install"><summary>Install steps</summary><ol><li>Use CPython 3.10–3.13, e.g. <code>python3.12 -m venv .venv</code> and activate it.</li><li><code>pip install "tescope-0.2.2-py3-none-any.whl[gui]"</code> (add <code>[bam]</code> for BAM/CRAM on Linux or macOS)</li><li><code>tescope --version</code>, then <code>tescope gui</code> or <code>tescope run &lt;config.yaml&gt;</code></li></ol></details>
+        </div>
+      </article>
+      <article class="os-card" aria-labelledby="any-5" data-reveal>
+        <header><div><h4 id="any-5" class="h3like">Source distribution</h4><p class="req">Any OS · same version as the wheel</p></div></header>
+        <div class="asset">
+          <p class="asset-name">tescope-0.2.2.tar.gz</p>
+          <dl>
+            <dt>Version</dt><dd>0.2.2</dd>
+            <dt>Architecture</dt><dd>any</dd>
+            <dt>Package</dt><dd>source distribution (sdist)</dd>
+            <dt>Size</dt><dd data-size-bytes="3044040">3.0 MB (3,044,040 bytes)</dd>
+          </dl>
+          <div class="sha"><code id="sha-5" data-sha256-for="tescope-0.2.2.tar.gz">2c623ae679e917ebfc1a32224e4a6c423091d94ceb5eaad794c08dac748eb234</code><button type="button" class="copy" data-copy="sha-5" data-label="tescope-0.2.2.tar.gz" hidden>Copy</button></div>
+          <a class="btn btn-primary" href="https://github.com/rna-current/tescope-public/releases/download/v0.2.2/tescope-0.2.2.tar.gz" data-asset="tescope-0.2.2.tar.gz">Download <span class="visually-hidden">tescope-0.2.2.tar.gz</span>(3.0 MB)</a>
+          <details class="install"><summary>Install steps</summary><ol><li>Source distribution of the same version; <code>pip install tescope-0.2.2.tar.gz</code> builds and installs it.</li><li>Same Python range as the wheel (CPython 3.10–3.13).</li></ol></details>
+        </div>
+      </article>
+      <article class="os-card" aria-labelledby="any-6" data-reveal>
+        <header><div><h4 id="any-6" class="h3like">Offline acceptance pack</h4><p class="req">SIMULATED test data · checks an installation</p></div></header>
+        <div class="asset">
+          <p class="asset-name">tescope-acceptance-pack-0.2.2.tar.gz</p>
+          <dl>
+            <dt>Version</dt><dd>0.2.2</dd>
+            <dt>Architecture</dt><dd>any</dd>
+            <dt>Package</dt><dd>offline acceptance test pack (SIMULATED test data)</dd>
+            <dt>Size</dt><dd data-size-bytes="1996567">2.0 MB (1,996,567 bytes)</dd>
+          </dl>
+          <div class="sha"><code id="sha-6" data-sha256-for="tescope-acceptance-pack-0.2.2.tar.gz">aa0a524ebc6e0b3c2a02a5e7cfa19c6ecf61d4c0bb3c2ee22a48cf739bbe29ae</code><button type="button" class="copy" data-copy="sha-6" data-label="tescope-acceptance-pack-0.2.2.tar.gz" hidden>Copy</button></div>
+          <a class="btn btn-primary" href="https://github.com/rna-current/tescope-public/releases/download/v0.2.2/tescope-acceptance-pack-0.2.2.tar.gz" data-asset="tescope-acceptance-pack-0.2.2.tar.gz">Download <span class="visually-hidden">tescope-acceptance-pack-0.2.2.tar.gz</span>(2.0 MB)</a>
+          <details class="install"><summary>Install steps</summary><ol><li>Needs the wheel installed. Unpack the archive and run <code>python verify.py</code> inside it.</li><li>Every result table must match its recorded checksum. The data are SIMULATED; the pack tests the installation, not biology.</li></ol></details>
+        </div>
+      </article>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" aria-labelledby="repro-title">
+  <div class="wrap grid-2">
+    <div class="prose" data-reveal>
+      <p class="eyebrow">Reproducibility</p>
+      <h2 id="repro-title">One file describes the analysis</h2>
+      <ul>
+        <li><strong>Single YAML project file.</strong> <em>Save project</em> in
+        the GUI or <code>--save-config</code> on the CLI writes it;
+        <code>tescope run</code> executes it; data exports include the exact
+        configuration that produced them.</li>
+        <li><strong>Provenance sidecars.</strong> Every figure export (PNG, SVG,
+        PDF) is written with a <code>.figure.json</code> sidecar recording the
+        version, configuration, annotation provenance and copy counts.</li>
+        <li><strong>Offline acceptance pack.</strong> A separate download with
+        <strong>SIMULATED</strong> test data (a synthetic “L1demo” element);
+        <code>python verify.py</code> reruns the analyses and byte-compares every
+        result table with the recorded checksums. It tests the installation,
+        not biology.</li>
+        <li><strong>Archived releases.</strong> Release 0.2.2 is archived on
+        Zenodo with a version-specific DOI.</li>
+      </ul>
+    </div>
+    <div class="prose" data-reveal>
+      <p class="eyebrow">Limitations</p>
+      <h2>Read before publishing a figure</h2>
+      <ul>
+        <li>Not a TE expression quantifier; multi-mapping reads in young
+        families are handled upstream by your aligner, and TEscope does not
+        correct that choice.</li>
+        <li>Results depend on the RepeatMasker annotation (library version,
+        assembly); within one hit, consensus positions are interpolated
+        linearly.</li>
+        <li>An aggregate profile summarises many copies; it is not the signal
+        of any single locus.</li>
+        <li>Consensus features are display metadata: Dfam features are shown
+        only for an exactly matching model, and user-defined features are the
+        user’s responsibility. They never change the numbers.</li>
+      </ul>
+      <p><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/limitations.md">Full list of limitations</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="docs" aria-labelledby="docs-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Documentation</p>
+      <h2 id="docs-title">Documentation for version 0.2.2</h2>
+      <p class="muted">Pages in the public repository at tag
+      <code>v0.2.2</code>, so they match the release you download.</p>
+    </div>
+    <ul class="doclist">
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/index.md">Documentation index</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/installation.md">Installation</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/quickstart.md">Quick start (GUI and CLI)</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/gui-guide.md">GUI guide</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/cli-guide.md">CLI guide</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/concepts.md">Concepts: consensus coordinates</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/input-formats.md">Input formats</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/outputs.md">Outputs</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/reproducibility.md">Reproducibility</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/feature-import.md">Importing features and locus estimates</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/limitations.md">Scientific limitations</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/troubleshooting.md">Troubleshooting</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/user-guide/README.md">User Guide (version 0.2.2)</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/user-guide/TEscope_User_Guide.pdf">User Guide, PDF (version 0.2.2)</a></li>
+      <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/RELEASE_NOTES.md">Release notes (0.2.2)</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-night" id="cite" aria-labelledby="cite-title">
+  <div class="wrap grid-2">
+    <div class="prose">
+      <p class="eyebrow">Citation</p>
+      <h2 id="cite-title">How to cite TEscope</h2>
+      <p>There is no peer-reviewed publication for TEscope yet. Please cite the
+      software archive with the exact version you used
+      (<code>tescope --version</code>):</p>
+      <div class="cite">
+        <p style="margin:0">Ha, H. (2026). <em>TEscope</em> (version 0.2.2)
+        [Computer software]. Zenodo.
+        <a href="https://doi.org/10.5281/zenodo.25550699">https://doi.org/10.5281/zenodo.25550699</a></p>
+      </div>
+      <p class="muted small" style="margin-top:1rem">Version DOI for 0.2.2:
+      <a href="https://doi.org/10.5281/zenodo.25550699">10.5281/zenodo.25550699</a>. Concept DOI
+      (all versions; resolves to the latest):
+      <a href="https://doi.org/10.5281/zenodo.24458255">10.5281/zenodo.24458255</a>.</p>
+    </div>
+    <div>
+<pre><code>@software{ha_tescope_0_2_2,
+  author    = {Ha, Hongseok},
+  title     = {TEscope},
+  version   = {0.2.2},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25550699},
+  url       = {https://doi.org/10.5281/zenodo.25550699}
+}</code></pre>
+      <h3>Licence and support</h3>
+      <p>TEscope is released under the <a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/LICENSE">MIT licence</a>.
+      Source code: <a href="https://github.com/rna-current/tescope-public">github.com/rna-current/tescope-public</a>. Questions and bug
+      reports: <a href="https://github.com/rna-current/tescope-public/issues">GitHub issues</a>.
+      Developer: Hongseok Ha, Department of Genomic Medicine, Biomedical Research Institute, Seoul National University Hospital, Seoul, Republic of Korea.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>OmicsBase</h2>
+      <p>A home for openly available research software and resources.
+      Developed by Hongseok Ha, Department of Genomic Medicine, Biomedical Research Institute, Seoul National University Hospital, Seoul, Republic of Korea.</p>
+      <p class="small">Download data generated from the TEscope release manifest (2026-12-23T04:34:57Z).</p>
+    </div>
+    <div>
+      <h2>TEscope</h2>
+      <ul>
+        <li><a href="../../tools/tescope/">Product page</a></li>
+        <li><a href="https://github.com/rna-current/tescope-public">Source code (GitHub)</a></li>
+        <li><a href="https://github.com/rna-current/tescope-public/issues">Questions and bug reports</a></li>
+        <li><a href="https://doi.org/10.5281/zenodo.24458255">Zenodo archive (all versions)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Credits</h2>
+      <ul>
+        <li>TEscope is released under the MIT licence.</li>
+        <li>Operating-system icons: Font Awesome Free 7.3.1 brands, <a href="https://creativecommons.org/licenses/by/4.0/">CC&nbsp;BY&nbsp;4.0</a>. Trademarks belong to their owners; no endorsement implied.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<p id="copy-status" class="visually-hidden" role="status" aria-live="polite"></p>
+<script src="../../assets/js/site.js" defer></script>
+</body>
+</html>

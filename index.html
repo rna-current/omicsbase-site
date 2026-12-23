@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmicsBase: openly available research software and resources</title>
+<meta name="description" content="OmicsBase is a home for openly available research software and resources for genomics, starting with TEscope.">
+<link rel="canonical" href="https://omicsbase.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OmicsBase">
+<meta property="og:title" content="OmicsBase">
+<meta property="og:description" content="OmicsBase is a home for openly available research software and resources for genomics, starting with TEscope.">
+<meta property="og:url" content="https://omicsbase.org/">
+<meta property="og:image" content="https://omicsbase.org/assets/img/og-omicsbase.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OmicsBase: openly available research software and resources">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OmicsBase">
+<meta name="twitter:description" content="OmicsBase is a home for openly available research software and resources for genomics, starting with TEscope.">
+<meta name="twitter:image" content="https://omicsbase.org/assets/img/og-omicsbase.png">
+<meta name="twitter:image:alt" content="OmicsBase: openly available research software and resources">
+<meta name="theme-color" content="#12294A">
+<link rel="icon" href="assets/img/omicsbase-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href=""><img src="assets/img/omicsbase-mark.svg" alt="" width="30" height="30">OmicsBase</a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#resources" aria-current="page">Resources</a></li>
+        <li><a href="tools/tescope/">TEscope</a></li>
+        <li><a href="tools/tescope/#download">Download</a></li>
+        <li><a href="tools/tescope/#docs">Documentation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Research software &amp; resources</p>
+      <h1 id="hero-title">OmicsBase</h1>
+      <p class="lede">A home for openly available research software and
+      resources for genomics. Each resource listed here is published with its
+      source code, a versioned archive with a DOI, checksummed downloads and a
+      plain statement of what it does not do.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tools/tescope/">Explore TEscope</a>
+        <a class="btn btn-ghost" href="#resources">All resources</a>
+      </div>
+      <p class="affil">Developed and maintained by Hongseok Ha, Department of Genomic Medicine, Biomedical Research Institute, Seoul National University Hospital, Seoul, Republic of Korea.</p>
+    </div>
+    <div class="hero-art draw" aria-hidden="true">
+      <svg viewBox="0 0 480 300" role="presentation" focusable="false">
+        <g fill="none" stroke-linecap="round">
+          <line x1="30" y1="250" x2="450" y2="250" stroke="#B9C2D0" stroke-width="1.5"/>
+          <rect x="30" y="222" width="420" height="12" rx="6" fill="#12294A" stroke="none"/>
+          <rect x="70" y="200" width="300" height="7" rx="3.5" fill="#8FB0DC" stroke="none"/>
+          <rect x="250" y="186" width="160" height="7" rx="3.5" fill="#8FB0DC" stroke="none"/>
+          <rect x="70" y="172" width="70" height="7" rx="3.5" fill="#E07A3C" stroke="none"/>
+          <path class="trace" d="M30 150 C 50 150, 58 40, 78 46 S 104 128, 130 120 S 170 104, 200 112 S 250 126, 280 118 S 330 100, 360 108 S 420 122, 450 114" stroke="#0B5E92" stroke-width="3"/>
+          <path d="M30 150 C 50 150, 58 92, 78 96 S 104 132, 130 128 S 170 122, 200 126 S 250 132, 280 128 S 330 122, 360 124 S 420 130, 450 128" stroke="#4A5468" stroke-width="1.6" stroke-dasharray="4 5"/>
+        </g>
+        <text x="30" y="276" font-family="system-ui, sans-serif" font-size="12" fill="#4A5468">5′</text>
+        <text x="438" y="276" font-family="system-ui, sans-serif" font-size="12" fill="#4A5468">3′</text>
+        <text x="240" y="292" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#4A5468">schematic, not data</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="resources" aria-labelledby="resources-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Resources</p>
+      <h2 id="resources-title">Released resources</h2>
+      <p class="muted">Only publicly released resources are listed. Others
+      appear here once they have a public release.</p>
+    </div>
+    <article class="resource" aria-labelledby="res-tescope" data-reveal>
+      <img class="resource-symbol" src="assets/img/tescope_symbol.svg" alt="" width="88" height="88">
+      <div>
+        <p class="eyebrow">Software · desktop application and command line</p>
+        <h3 id="res-tescope"><a href="tools/tescope/">TEscope</a></h3>
+        <p>Projects your own genomic signals (coverage, peaks, sites) onto
+        transposable-element consensus coordinates, so that fragmented and
+        truncated copies keep their true position along the element model,
+        and aggregates them across copies with the per-position copy support
+        always shown.</p>
+        <dl class="meta">
+          <dt>Status</dt><dd><span class="tag tag-ok">Released</span> version 0.2.2, 23 December 2026</dd>
+          <dt>Platforms</dt><dd>Windows x86_64, macOS Apple silicon, Linux x86_64; Python wheel (CPython 3.10–3.13)</dd>
+          <dt>Licence</dt><dd>MIT</dd>
+          <dt>Archive</dt><dd><a href="https://doi.org/10.5281/zenodo.25550699">doi:10.5281/zenodo.25550699</a> (version 0.2.2)</dd>
+        </dl>
+        <ul class="linklist">
+          <li><a href="tools/tescope/">Product page</a></li>
+          <li><a href="tools/tescope/#download">Download</a></li>
+          <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/index.md">Documentation</a></li>
+          <li><a href="https://github.com/rna-current/tescope-public">Source code</a></li>
+          <li><a href="tools/tescope/#cite">How to cite</a></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="principles-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How resources are published</p>
+      <h2 id="principles-title">Open, versioned and verifiable</h2>
+    </div>
+    <div class="grid-3">
+      <div class="feature" data-reveal>
+        <h3>Open source</h3>
+        <p>Code is public under an open licence, with issues open for
+        questions and bug reports.</p>
+      </div>
+      <div class="feature" data-reveal>
+        <h3>Archived versions</h3>
+        <p>Each release is deposited on Zenodo with a version DOI, plus a
+        concept DOI that always resolves to the latest version.</p>
+      </div>
+      <div class="feature" data-reveal>
+        <h3>Stated limits</h3>
+        <p>Downloads list file size and SHA-256; platform gaps, unsigned
+        builds and scientific limitations are written out, not implied.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" aria-labelledby="links-title">
+  <div class="wrap grid-2">
+    <div class="prose">
+      <p class="eyebrow">Documentation, code and citation</p>
+      <h2 id="links-title">Where to find things</h2>
+      <ul>
+        <li><a href="https://github.com/rna-current/tescope-public/blob/v0.2.2/docs/index.md">TEscope documentation</a> (repository, version 0.2.2)</li>
+        <li><a href="https://github.com/rna-current/tescope-public">TEscope source code</a> on GitHub</li>
+        <li><a href="tools/tescope/#download">Downloads and checksums</a></li>
+        <li><a href="tools/tescope/#cite">Citing TEscope</a>: concept DOI
+        <a href="https://doi.org/10.5281/zenodo.24458255">10.5281/zenodo.24458255</a></li>
+      </ul>
+    </div>
+    <div class="prose" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Questions and support</h2>
+      <p>Support runs through the public issue tracker, so that answers stay
+      visible to every user. Please include your operating system, the
+      TEscope version (<code>tescope --version</code> or Help ▸ About) and
+      the steps to reproduce.</p>
+      <p><a class="btn btn-ghost" href="https://github.com/rna-current/tescope-public/issues">Open a GitHub issue</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>OmicsBase</h2>
+      <p>A home for openly available research software and resources.
+      Developed by Hongseok Ha, Department of Genomic Medicine, Biomedical Research Institute, Seoul National University Hospital, Seoul, Republic of Korea.</p>
+      <p class="small">Download data generated from the TEscope release manifest (2026-12-23T04:34:57Z).</p>
+    </div>
+    <div>
+      <h2>TEscope</h2>
+      <ul>
+        <li><a href="tools/tescope/">Product page</a></li>
+        <li><a href="https://github.com/rna-current/tescope-public">Source code (GitHub)</a></li>
+        <li><a href="https://github.com/rna-current/tescope-public/issues">Questions and bug reports</a></li>
+        <li><a href="https://doi.org/10.5281/zenodo.24458255">Zenodo archive (all versions)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Credits</h2>
+      <ul>
+        <li>TEscope is released under the MIT licence.</li>
+        <li>Operating-system icons: Font Awesome Free 7.3.1 brands, <a href="https://creativecommons.org/licenses/by/4.0/">CC&nbsp;BY&nbsp;4.0</a>. Trademarks belong to their owners; no endorsement implied.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<p id="copy-status" class="visually-hidden" role="status" aria-live="polite"></p>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
